@@ -402,7 +402,38 @@ def f013():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013}
+def f014():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　之第七　真而切', 13, FADE))
+    # 地一線
+    s.append(L(96, 262, 430, 262, 2, INK))
+    s.append(T(112, 280, '一者，地也', 9, FADE, 'start'))
+    # 艸出地：茎与大枝
+    s.append(L(250, 260, 256, 150, 3, INK))
+    s.append(L(256, 210, 218, 176, 2.2, INK))
+    s.append(L(256, 190, 292, 152, 2.2, INK))
+    s.append(L(256, 172, 232, 142, 1.6, INK))
+    s.append(L(256, 150, 262, 118, 1.4, INK))
+    # 出
+    s.append(T(330, 120, '出', 22, ZHE))
+    s.append(L(330, 134, 330, 196, 1, ZHE))
+    s.append(L(324, 186, 330, 196, 0.8, ZHE))
+    s.append(L(336, 186, 330, 196, 0.8, ZHE))
+    # 右说
+    s.append(T(470, 96, '說文：之，出也', 12, INK, 'start'))
+    s.append(T(470, 120, '象艸過屮，枝莖益大，有所之', 9.5, FADE, 'start'))
+    s.append(T(470, 162, '一横为地，艸自地出；', 10, INK, 'start'))
+    s.append(T(470, 184, '枝茎渐大，故曰有所之。', 10, INK, 'start'))
+    s.append(T(470, 226, '之之為字，本是一株草', 10, FADE, 'start'))
+    s.append(T(470, 248, '从地里长出来的样子。', 10, FADE, 'start'))
+    s.append(T(470, 290, '虚字之用，在语法不在名物', 9, FADE, 'start'))
+    s.append(T(380, 372, '之者，非往之謂，乃出之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014}
 
 
 def build(n):
