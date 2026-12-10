@@ -493,7 +493,44 @@ def f016():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016}
+def f017():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　虞第十　元俱切·與模通', 13, FADE))
+    # 左：騶虞
+    s.append('<path d="M118,188 C142,178 186,178 208,188 C214,196 214,206 208,212 C186,222 142,222 118,212 C112,204 112,196 118,188 Z" stroke="%s" stroke-width="1.6" fill="none"/>' % INK)
+    s.append(C(110, 191, 5.5, INK, 1.2, INK))          # 首
+    s.append(L(105, 186, 96, 178, 1.0, INK))          # 耳
+    s.append(C(108, 188, 1.5, INK, 1, INK))          # 目
+    for lx in (130, 158, 186, 204):
+        s.append(L(lx, 220, lx, 240, 1.2, INK))      # 足
+    s.append('<path d="M208,190 C236,178 232,152 244,142" stroke="%s" stroke-width="1.6" fill="none"/>' % INK)
+    for i2 in range(3):
+        x = 140 + i2 * 22
+        s.append(L(x, 184, x + 10, 208, 0.7, LINE))
+    s.append(T(168, 258, '騶虞　白虎黑文　仁獸', 9, FADE))
+    s.append(T(168, 278, '尾長於身　食自死之肉', 8.5, FADE))
+    # 中：借
+    s.append(L(268, 196, 470, 196, 0.9, LINE))
+    s.append(C(268, 196, 2.2, FADE, 1, FADE))
+    s.append(T(369, 182, '借', 10, ZHE))
+    s.append(T(369, 218, '由物名而事理', 8.5, FADE))
+    # 右：關
+    s.append('<path d="M520,232 L520,156 L576,140 L576,232" stroke="%s" stroke-width="1.6" fill="none"/>' % INK)
+    s.append(L(520, 156, 576, 140, 1.0, FADE))
+    for k in range(1, 4):
+        s.append(L(520, 232 - k * 24, 576, 232 - k * 24 - 0.0, 0.8, LINE))
+    s.append(T(548, 124, '備', 12, ZHE))
+    s.append(T(548, 258, '戒不虞', 9.5, FADE))
+    s.append(T(548, 280, '易·萃', 8, FADE))
+    # 说
+    s.append(T(300, 316, '安也、度也、助也、樂也——皆由「備」出', 9, FADE))
+    s.append(T(380, 372, '虞者，非騶虞之謂，乃備之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017}
 
 
 def build(n):
