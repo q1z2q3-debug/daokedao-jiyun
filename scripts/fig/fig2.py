@@ -1106,7 +1106,28 @@ def f039():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039}
+def f040():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　爻第五　何交切·與宵通', 13, FADE))
+    # 爻：两× 相叠
+    for y0 in (176, 246):
+        s.append('<path d="M252,%d L348,%d" stroke="%s" stroke-width="1.6" fill="none"/>' % (y0, y0 + 44, ZHE))
+        s.append('<path d="M348,%d L252,%d" stroke="%s" stroke-width="1.6" fill="none"/>' % (y0, y0 + 44, ZHE))
+    s.append('<path d="M300,152 L300,326" stroke="%s" stroke-width="0.6" stroke-dasharray="6 6" fill="none"/>' % FADE)
+    s.append(T(300, 348, '交而后成卦', 8.8, FADE))
+    s.append(T(96, 96, '說文：爻，交也', 12, INK, 'start'))
+    s.append(T(96, 122, '象易六爻頭交也', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '两画相交', 9.5, INK, 'start'))
+    s.append(T(430, 184, '卦乃可起', 9.5, INK, 'start'))
+    s.append(T(430, 224, '交而不乱', 9.0, FADE, 'start'))
+    s.append(T(430, 244, '乃成卦', 9.0, FADE, 'start'))
+    s.append(T(380, 386, '爻者，非畫之謂，乃交之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040}
 
 
 def build(n):
