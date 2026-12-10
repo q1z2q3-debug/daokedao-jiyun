@@ -618,7 +618,30 @@ def f020():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020}
+def f021():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　皆第十四　居諧切·與佳通', 13, FADE))
+    # 数物
+    for i, x in enumerate([262, 330, 398, 456]):
+        s.append(L(x, 232, x, 190, 1.2, FADE))
+        s.append(C(x, 182, 7 if i % 2 == 0 else 4, INK, 1.0, INK))
+    # 括
+    s.append('<path d="M244,246 C244,262 250,268 262,268 L470,268 C482,268 488,262 488,246" stroke="%s" stroke-width="1.6" fill="none"/>' % ZHE)
+    s.append(T(366, 292, '一括總之　不數而盡', 9, FADE))
+    s.append(T(366, 158, '一·二·三·四　不計其數', 8.5, FADE))
+    # 说
+    s.append(T(96, 96, '說文：皆，俱詞也', 12, INK, 'start'))
+    s.append(T(96, 122, '或作皆　文二十八', 9.5, FADE, 'start'))
+    s.append(T(520, 200, '皆字不含數', 9.5, INK, 'start'))
+    s.append(T(520, 224, '所含者已盡', 9.5, INK, 'start'))
+    s.append(T(520, 262, '虚字之實　在其位', 9.5, FADE, 'start'))
+    s.append(T(380, 372, '皆者，非盡數之謂，乃同之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021}
 
 
 def build(n):
