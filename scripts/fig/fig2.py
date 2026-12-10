@@ -1029,7 +1029,34 @@ def f036():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036}
+def f037():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　僊第二　相然切·與先通', 13, FADE))
+    # 断地线
+    s.append('<path d="M120,322 L470,322" stroke="%s" stroke-width="0.9" fill="none"/>' % INK)
+    # 人已离地
+    s.append('<circle cx="318" cy="186" r="8" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M318,194 L318,246" stroke="%s" stroke-width="1.3" fill="none"/>' % INK)
+    s.append('<path d="M318,246 L306,286 M318,246 L330,284" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M318,212 L296,232 M318,214 L342,228" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    # 故居
+    s.append('<path d="M196,300 L226,272 L256,300" stroke="%s" stroke-width="1" fill="none"/>' % FADE)
+    s.append('<path d="M206,300 L206,322 M246,300 L246,322" stroke="%s" stroke-width="0.8" fill="none"/>' % FADE)
+    s.append(T(226, 342, '故居', 8.4, FADE))
+    s.append(T(318, 306, '去地半寸', 8.4, ZHE))
+    s.append(T(96, 96, '說文：僊，長生㒨去', 12, INK, 'start'))
+    s.append(T(96, 122, '隸作僊　通作仙', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '去此而他', 9.5, INK, 'start'))
+    s.append(T(430, 184, '人不见其死', 9.5, INK, 'start'))
+    s.append(T(430, 208, '遂谓之长生', 9.5, INK, 'start'))
+    s.append(T(430, 244, '长生是果　迁是因', 9.0, FADE, 'start'))
+    s.append(T(380, 386, '僊者，非不死之謂，乃遷之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037}
 
 
 def build(n):
