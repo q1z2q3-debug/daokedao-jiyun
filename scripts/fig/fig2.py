@@ -1001,7 +1001,35 @@ def f035():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035}
+def f036():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　先第一　蕭前切·與僊通', 13, FADE))
+    # 路
+    s.append('<path d="M120,330 L360,330" stroke="%s" stroke-width="1" fill="none"/>' % FADE)
+    # 人 前行
+    s.append('<circle cx="300" cy="212" r="8" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M300,220 L300,258" stroke="%s" stroke-width="1.3" fill="none"/>' % INK)
+    s.append('<path d="M300,258 L292,292 M300,258 L310,292" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M300,232 L326,244 M300,236 L276,250" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    # 影（后）
+    s.append('<path d="M292,292 L258,326" stroke="%s" stroke-width="0.8" stroke-dasharray="4 5" fill="none"/>' % FADE)
+    s.append('<path d="M310,292 L282,326" stroke="%s" stroke-width="0.8" stroke-dasharray="4 5" fill="none"/>' % FADE)
+    s.append('<path d="M338,270 L374,270" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append('<path d="M374,270 L364,264 M374,270 L364,276" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append(T(356, 256, '前', 9.5, ZHE))
+    s.append(T(252, 300, '影在后', 8.4, FADE))
+    s.append(T(96, 96, '說文：先，前進也', 12, INK, 'start'))
+    s.append(T(96, 122, '一曰始也　又姓', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '前者对其后', 9.5, INK, 'start'))
+    s.append(T(430, 184, '始者对其后之无', 9.5, INK, 'start'))
+    s.append(T(430, 224, '足在前为前　时为始', 9.2, FADE, 'start'))
+    s.append(T(380, 384, '先者，非前之謂，乃始之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036}
 
 
 def build(n):
