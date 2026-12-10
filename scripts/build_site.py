@@ -139,7 +139,10 @@ def build_pages(cnt, chs):
                      css=CSS, body=mulu, foot='润泽说 道可道之集韵 · v' + VER))
     pend = [it for it in items if not os.path.exists(os.path.join(K, '%03d.html' % it['no']))]
     if not pend:
-        dbody = ('<h1>待补</h1><div class="meta">導讀 7／7 課　·　逐韵读本 0 韵</div>'
+        nd = len([it for it in items if it['no'] <= 7])
+        ny = len([it for it in items if it['no'] > 7])
+        dbody = ('<h1>待补</h1><div class="meta">導讀 %d／7 課　·　逐韵读本 %d／206 韵</div>'
+                 % (nd, ny) +
                  '<p style="text-align:center;color:#7C6D5C">二百六韻逐韻落盤，雙圖與田字格隨課同出。</p>'
                  '<p style="text-align:center;color:#7C6D5C">一韵一课，二百六韵依集韵原本次第，不跳韵、不并韵；'
                  '平声四卷、上声二卷、去声二卷、入声二卷，逐卷开读。</p>')

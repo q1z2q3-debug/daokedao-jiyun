@@ -209,7 +209,42 @@ def f007():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007}
+def f008():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　東第一　都籠切·獨用', 13, FADE))
+    # 木
+    s.append(L(226, 302, 226, 78, 3))
+    s.append(L(232, 300, 232, 82, 1, FADE))
+    for (y0, dx, dy) in ((150, -34, -32), (150, 34, -32), (108, -24, -24), (108, 24, -24), (246, -18, -20)):
+        s.append(L(229, y0, 229 + dx, y0 + dy, 2))
+        s.append(L(229, y0, 229 + dx, y0 + dy, 1, FADE))
+    # 日居木中
+    s.append(C(229, 186, 34, ZHE, 1.6))
+    s.append(T(229, 194, '日', 20, ZHE))
+    for a in range(8):
+        import math
+        ang = a * 45
+        x0 = 229 + math.cos(ang * math.pi / 180) * 40
+        y0 = 186 + math.sin(ang * math.pi / 180) * 40
+        x1 = 229 + math.cos(ang * math.pi / 180) * 50
+        y1 = 186 + math.sin(ang * math.pi / 180) * 50
+        s.append(L(round(x0, 1), round(y0, 1), round(x1, 1), round(y1, 1), 0.7, FADE))
+    s.append(T(229, 336, '日在木中', 10, FADE))
+    # 右说
+    s.append(T(470, 96, '說文：東，動也', 13, INK, 'start'))
+    s.append(T(470, 122, '从木。官溥說：从日在木中', 11, INK, 'start'))
+    s.append(T(470, 168, '从木者，木之形；', 10, FADE, 'start'))
+    s.append(T(470, 190, '日在木中者，光之藏。', 10, FADE, 'start'))
+    s.append(T(470, 232, '光不出木而動已生，', 10, INK, 'start'))
+    s.append(T(470, 254, '故曰春方，故曰東方。', 10, INK, 'start'))
+    s.append(T(470, 292, '方位者後起，動者本義', 9, FADE, 'start'))
+    s.append(T(380, 372, '東者，非方位之謂，乃動之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008}
 
 
 def build(n):

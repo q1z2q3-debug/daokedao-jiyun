@@ -244,7 +244,37 @@ def sc_007(d):
     seal(d, 688, 322)
 
 
-SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007}
+def circ(d, cx, cy, r, w=1.2, col=INK):
+    d.ellipse([(cx - r) * SS, (cy - r) * SS, (cx + r) * SS, (cy + r) * SS],
+              outline=col, width=max(1, int(w * SS * 0.7)))
+
+
+def sc_008(d):
+    txt(d, 300, 24, '集韻卷一　平聲一　東第一（都籠切·獨用）　三十九户　六百八十九字', 10, FADE)
+    box(d, 96, 62, 400, 292, w=1.4)
+    heads = ['東', '通', '同', '籠', '蓬', '蒙', '檧', '怱', '㚇', '叢',
+             '洪', '灴', '空', '公', '翁', '㟅', '□', '豐', '風', '馮',
+             '瞢', '嵩', '充', '終', '戎', '崇', '中', '忡', '蟲', '隆',
+             '融', '雄', '弓', '穹', '焢', '窮', '□', '□', '魟']
+    for i, ch in enumerate(heads):
+        c, r = i % 8, i // 8
+        cx, cy = 122 + c * 35, 88 + r * 38
+        circ(d, cx, cy, 13, 1.1, INK if ch != '□' else FADE)
+        txt(d, cx, cy + 1, ch, 8, INK if ch != '□' else FADE)
+    line(d, 110, 280, 386, 280, w=0.8, col=FADE)
+    txt(d, 248, 306, '一圓一户　自東至魟　三十九户止於末', 8, FADE)
+    txt(d, 500, 100, '户　三十九', 11, ZHE, anchor='lm')
+    txt(d, 500, 126, '字　六百八十九', 10, INK, anchor='lm')
+    txt(d, 500, 152, '最户　同七十二字', 10, INK, anchor='lm')
+    txt(d, 500, 178, '小户　魟一字', 10, INK, anchor='lm')
+    txt(d, 500, 210, '户之大小，不関音理', 9, FADE, anchor='lm')
+    txt(d, 300, 322, '廣韻東韵三十四户　集韻三十九户', 9, FADE)
+    txt(d, 300, 350, '東者，非方位之謂，乃動之謂也', 12, INK)
+    caption(d, 690, 46, '集韻卷一　東第一')
+    seal(d, 688, 322)
+
+
+SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007, 8: sc_008}
 
 
 def build(n):
