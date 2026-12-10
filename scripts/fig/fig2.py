@@ -560,7 +560,35 @@ def f018():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018}
+def f019():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　齊第十二　前西切·獨用', 13, FADE))
+    # 田
+    s.append(L(150, 262, 420, 262, 1.6, INK))
+    s.append(L(150, 262, 160, 286, 1.0, FADE))
+    s.append(L(420, 262, 410, 286, 1.0, FADE))
+    xs = [205, 285, 365]
+    for i, x in enumerate(xs):
+        s.append(L(x, 262, x, 156, 1.4, INK))
+        s.append('<path d="M%d,178 C%d,166 %d,158 %d,148 C%d,158 %d,166 %d,178 Z" stroke="%s" stroke-width="1.2" fill="none"/>'
+                 % (x - 6, x - 7, x - 3, x, x + 3, x + 7, x + 6, INK))
+        for k in range(1, 4):
+            s.append(L(x - 4, 178 + k * 8, x + 4, 172 + k * 8, 0.6, LINE))
+    s.append(L(190, 148, 380, 148, 1.6, ZHE))
+    s.append(T(392, 150, '上平', 9, ZHE, 'start'))
+    s.append(T(285, 306, '禾麥吐穗　穗端齊平', 9, FADE))
+    # 说
+    s.append(T(96, 96, '說文：禾麥吐穗上平也，象形', 11.5, INK, 'start'))
+    s.append(T(470, 176, '三穗並出，其端自平', 9.5, INK, 'start'))
+    s.append(T(470, 200, '非人齊之，天齊之也', 9.5, INK, 'start'))
+    s.append(T(470, 240, '齊不在同，在均', 10, FADE, 'start'))
+    s.append(T(380, 372, '齊者，非齊一之謂，乃平之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019}
 
 
 def build(n):
