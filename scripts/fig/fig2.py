@@ -367,7 +367,42 @@ def f012():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012}
+def f013():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　脂第六　蒸夷切', 13, FADE))
+    # 脂：戴角，凝
+    s.append(C(170, 190, 58, INK, 1.4))
+    s.append(T(170, 122, '戴角者脂', 9, FADE))
+    for (x, y) in ((150, 160), (178, 168), (154, 196), (182, 202), (168, 224)):
+        s.append(R(x, y, 14, 14, ZHE, 0.8))
+    s.append(T(170, 268, '凝而不流', 9, ZHE))
+    # 膏：無角，流
+    s.append(C(330, 190, 58, FADE, 1.0))
+    s.append(T(330, 122, '無角者膏', 9, FADE))
+    for i in range(4):
+        y = 160 + i * 16
+        for k in range(3):
+            x0 = 298 + k * 22
+            s.append(L(x0, y, x0 + 9, y - 5, 0.8, LINE))
+            s.append(L(x0 + 9, y - 5, x0 + 18, y, 0.8, LINE))
+    s.append(T(330, 268, '流而不凝', 9, FADE))
+    # 一判
+    s.append(T(250, 190, '一', 10, FADE))
+    s.append(T(250, 210, '判', 10, FADE))
+    s.append(T(480, 100, '說文：戴角者脂，無角者膏', 11, INK, 'start'))
+    s.append(T(480, 126, '角之有无，即凝流之别', 9, FADE, 'start'))
+    s.append(T(480, 168, '脂凝而蓄，膏流而用；', 10, INK, 'start'))
+    s.append(T(480, 190, '蓄者待時，用者即事。', 10, INK, 'start'))
+    s.append(T(480, 232, '四十六户、七百二十字，', 10, FADE, 'start'))
+    s.append(T(480, 254, '皆蓄於一韵之内而不散。', 10, FADE, 'start'))
+    s.append(T(480, 296, '支脂之分，系於一音之細', 9, FADE, 'start'))
+    s.append(T(380, 372, '脂者，非膏之謂，乃凝之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013}
 
 
 def build(n):
