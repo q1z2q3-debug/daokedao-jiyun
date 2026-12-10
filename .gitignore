@@ -1,0 +1,5 @@
+*.apk
+!docs/dl/*.apk
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+__pycache__/
