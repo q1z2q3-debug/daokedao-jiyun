@@ -770,7 +770,34 @@ def sc_025(d):
     seal(d, 688, 322)
 
 
-SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007, 8: sc_008, 9: sc_009, 10: sc_010, 11: sc_011, 12: sc_012, 13: sc_013, 14: sc_014, 15: sc_015, 16: sc_016, 17: sc_017, 18: sc_018, 19: sc_019, 20: sc_020, 21: sc_021, 22: sc_022, 23: sc_023, 24: sc_024, 25: sc_025}
+def sc_026(d):
+    txt(d, 300, 24, '集韻卷二　平聲二　臻第十九（緇詵切）　四户　六十字', 9.2, FADE)
+    box(d, 92, 62, 486, 282, w=1.4)
+    ns = [17, 34, 8, 1]
+    big = {1: '莘', 0: '臻'}
+    for i, n in enumerate(ns):
+        cx, cy = 220 + i * 74, 170
+        rad = 8 + (n / 34.0) * 22
+        circ(d, cx, cy, rad, 1.1, ZHE if i in big else INK)
+        if i in big:
+            txt(d, cx, cy + 1, big[i], 10, ZHE)
+    line(d, 104, 292, 474, 292, w=0.8, col=FADE)
+    txt(d, 291, 306, '四圓　莘一户独占半韵', 7.5, FADE)
+    txt(d, 520, 96, '户　四', 10.5, ZHE, anchor='lm')
+    txt(d, 520, 120, '字　六十', 9.5, INK, anchor='lm')
+    txt(d, 520, 146, '莘　三十四', 9.5, INK, anchor='lm')
+    txt(d, 520, 166, '臻　十七', 9.5, INK, anchor='lm')
+    txt(d, 520, 186, '榛　八', 9.5, INK, anchor='lm')
+    txt(d, 520, 212, '孤户　瀙 一字', 8.5, FADE, anchor='lm')
+    txt(d, 520, 234, '廣韻臻韵五户', 8.5, FADE, anchor='lm')
+    txt(d, 520, 254, '真諄臻　三十三·十七·四', 8.2, FADE, anchor='lm')
+    txt(d, 300, 330, '三韵收束　層層遞減', 9, FADE)
+    txt(d, 300, 356, '臻者，非至之謂，乃盡至之謂也', 12, INK)
+    caption(d, 690, 46, '集韻卷二　臻第十九')
+    seal(d, 688, 322)
+
+
+SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007, 8: sc_008, 9: sc_009, 10: sc_010, 11: sc_011, 12: sc_012, 13: sc_013, 14: sc_014, 15: sc_015, 16: sc_016, 17: sc_017, 18: sc_018, 19: sc_019, 20: sc_020, 21: sc_021, 22: sc_022, 23: sc_023, 24: sc_024, 25: sc_025, 26: sc_026}
 
 
 def build(n):
