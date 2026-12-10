@@ -83,7 +83,133 @@ def f001():
     return ''.join(s)
 
 
-FIGS = {1: f001}
+def f002():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　十卷　聲—卷—韻', 13, FADE))
+    # 上：四声
+    for i, (n, c) in enumerate((('平', '四卷'), ('上', '二卷'), ('去', '二卷'), ('入', '二卷'))):
+        x = 150 + i * 150
+        s.append(R(x, 56, 96, 44, ZHE, 1.2))
+        s.append(T(x + 48, 84, n, 20, ZHE, bold=True))
+        s.append(T(x + 48, 116, c, 10, FADE))
+        s.append(L(x + 48, 122, x + 48, 158, 0.8, LINE))
+    # 中：十卷
+    for i in range(10):
+        x = 118 + i * 52
+        s.append(R(x, 168, 40, 56, INK, 1))
+        s.append(T(x + 20, 202, '卷' + '一二三四五六七八九十'[i], 10, INK))
+    # 下：韵数
+    for i, (n, c) in enumerate((('平', '五十七'), ('上', '五十五'), ('去', '六十'), ('入', '三十四'))):
+        x = 170 + i * 140
+        s.append(T(x, 258, n + ' ' + c, 11, INK))
+        s.append(L(x, 240, x, 232, 0.6, LINE))
+    s.append(T(380, 300, '卷在聲與韻之間：因字立卷，不為韻立', 10, FADE))
+    s.append(T(380, 356, '十卷者，非卷帙之十，乃四聲各分其卷之十也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f003():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲五十七', 13, FADE))
+    # 一柱：平，旁注不上去入
+    s.append(R(340, 70, 80, 190, INK, 1.4))
+    s.append(T(380, 130, '平', 40, ZHE, bold=True))
+    s.append(T(380, 176, '五十七韻', 10, INK))
+    s.append(T(380, 200, '卷一至卷四', 10, FADE))
+    s.append(T(380, 226, '字最多　韻最衆', 9, FADE))
+    # 左：三声排除
+    for i, n in enumerate(('上', '去', '入')):
+        y = 96 + i * 60
+        s.append(T(250, y, n, 16, FADE, bold=True))
+        s.append(L(272, y - 5, 334, 120 + i * 40, 0.8, LINE))
+    s.append(T(250, 300, '不屬三者，盡歸於平', 9, FADE))
+    s.append(T(560, 110, '平聲無升降', 10, INK, anchor='start'))
+    s.append(T(560, 136, '無塞尾', 10, INK, anchor='start'))
+    s.append(T(560, 168, '故名「平」', 9, FADE, anchor='start'))
+    s.append(T(560, 204, '其實是不上去入', 9, ZHE, anchor='start'))
+    s.append(T(380, 340, '平聲者，非平之謂，乃不上去入之謂也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f004():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　上聲五十五', 13, FADE))
+    # 由平而上而止
+    s.append(L(180, 300, 300, 120, 1.4, INK))
+    s.append(L(300, 120, 380, 132, 1.0, ZHE))
+    s.append(C(180, 300, 4, INK, 1, INK))
+    s.append(C(300, 120, 4, ZHE, 1, INK))
+    s.append(T(160, 322, '平', 14, FADE))
+    s.append(T(300, 96, '上', 14, ZHE, bold=True))
+    s.append(T(400, 132, '轉而不落', 9, FADE, anchor='start'))
+    s.append(T(560, 110, '五十五韻', 11, INK, anchor='start'))
+    s.append(T(560, 136, '卷五 二十六', 9, FADE, anchor='start'))
+    s.append(T(560, 158, '卷六 二十九', 9, FADE, anchor='start'))
+    s.append(T(560, 190, '古寫：蕫 㫖 噳 潜 晧', 9, ZHE, anchor='start'))
+    s.append(T(380, 356, '上聲者，非升之謂，乃由平而轉之謂也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f005():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　去聲六十', 13, FADE))
+    s.append(L(180, 100, 320, 260, 1.4, INK))
+    s.append(L(320, 260, 344, 262, 1.0, ZHE))
+    s.append(C(180, 100, 4, INK, 1, INK))
+    s.append(C(320, 260, 4, ZHE, 1, INK))
+    s.append(T(160, 88, '上', 14, FADE))
+    s.append(T(330, 288, '去', 14, ZHE, bold=True))
+    s.append(T(560, 110, '六十韻　四聲之最', 11, INK, anchor='start'))
+    s.append(T(560, 136, '卷七 三十一', 9, FADE, anchor='start'))
+    s.append(T(560, 158, '卷八 二十九', 9, FADE, anchor='start'))
+    s.append(T(560, 190, '去者，送之至底', 9, ZHE, anchor='start'))
+    s.append(T(380, 356, '去聲者，非去之謂，乃送之謂也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f006():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　入聲三十四　三尾', 13, FADE))
+    for i, (n, c) in enumerate((('-k', '十二'), ('-t', '十三'), ('-p', '九'))):
+        x = 200 + i * 130
+        s.append(L(x, 110, x, 240, 3, INK))
+        s.append(L(x - 12, 240, x + 12, 240, 1.4, ZHE))
+        s.append(T(x, 96, n, 14, ZHE, bold=True))
+        s.append(T(x, 268, c + '韻', 10, INK))
+    s.append(T(380, 300, '閉在喉、在舌、在唇：一讀即斷', 10, FADE))
+    s.append(T(380, 348, '入聲者，非入之謂，乃塞之謂也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f007():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　同用獨用', 13, FADE))
+    s.append(C(300, 170, 46, INK))
+    s.append(T(300, 176, '冬', 18, INK))
+    s.append(C(430, 170, 46, FADE))
+    s.append(T(430, 176, '鍾', 18, FADE))
+    for i in range(4):
+        s.append(L(346, 160 + i * 6, 384, 160 + i * 6, 0.6, ZHE))
+    s.append(T(365, 140, '通', 10, ZHE))
+    s.append(T(365, 210, '可通押　非同音', 9, FADE))
+    s.append(T(380, 268, '音同則並　音近則通', 11, INK))
+    s.append(T(380, 348, '同用者，非音同之謂，乃可通押之謂也', 13, INK))
+    s.append(seal())
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007}
 
 
 def build(n):
