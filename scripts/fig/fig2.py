@@ -810,7 +810,32 @@ def f027():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027}
+def f028():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　欣第二十一　許斤切·與文通', 13, FADE))
+    # 面
+    s.append('<path d="M198,150 C198,126 250,120 250,160 C250,204 224,222 206,214" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append(C(228, 168, 2.2, INK, 1, INK))
+    s.append('<path d="M216,204 C226,198 238,198 246,202" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    # 声
+    for k in range(3):
+        y0 = 176 + k * 16
+        s.append('<path d="M282,%d Q306,%d 330,%d" stroke="%s" stroke-width="1.1" fill="none"/>' % (y0, y0 - 8, y0 - 2, FADE))
+    s.append(T(196, 262, '笑見于色', 9, FADE))
+    s.append(T(340, 246, '喜出于聲', 9, FADE))
+    # 说
+    s.append(T(96, 96, '說文：欣，笑喜也', 12, INK, 'start'))
+    s.append(T(96, 122, '或作俽惞　文十五', 9.5, FADE, 'start'))
+    s.append(T(470, 150, '喜在心', 9.5, INK, 'start'))
+    s.append(T(470, 174, '笑在聲', 9.5, INK, 'start'))
+    s.append(T(470, 214, '喜之至，不能不笑', 9.5, FADE, 'start'))
+    s.append(T(380, 372, '欣者，非喜之謂，乃笑喜之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028}
 
 
 def build(n):
