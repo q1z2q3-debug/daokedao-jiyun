@@ -641,7 +641,41 @@ def f021():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021}
+def f022():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　灰第十五　呼回切·與咍通', 13, FADE))
+    # 左：盛火
+    for i, x in enumerate([236, 262, 288]):
+        h = 70 - abs(262 - x) * 0.5
+        s.append('<path d="M%d,%d C%d,%d %d,%d %d,%d C%d,%d %d,%d %d,%d Z" stroke="%s" stroke-width="1.2" fill="none"/>'
+                 % (x - 8, 246, x - 10, 246 - h * 0.6, x - 4, 246 - h, x, 246 - h - 6,
+                    x + 4, 246 - h, x + 10, 246 - h * 0.6, x + 8, 246, INK))
+    s.append(L(212, 246, 312, 246, 1.6, INK))
+    s.append(T(262, 272, '盛火　不可執', 9, FADE))
+    # 灭
+    s.append(L(330, 214, 396, 214, 0.9, LINE))
+    s.append(T(363, 200, '滅', 10, ZHE))
+    # 右：余烬
+    s.append(L(420, 246, 520, 246, 1.6, INK))
+    for i in range(7):
+        dx = 424 + i * 14
+        dy = 238 - (i % 3) * 4
+        s.append(C(dx, dy, 3 + (i % 2), FADE, 0.8, FADE))
+    s.append(T(470, 272, '餘㶳　可以執持', 9, FADE))
+    s.append(T(470, 208, '又　手也', 8.5, FADE))
+    # 说
+    s.append(T(96, 96, '說文：灰，死火餘㶳，从火又', 11, INK, 'start'))
+    s.append(T(96, 122, '[又] 手也，火既滅可以執持', 9.5, FADE, 'start'))
+    s.append(T(560, 176, '火盛不可执', 9.5, INK, 'start'))
+    s.append(T(560, 200, '火灭乃可掬', 9.5, INK, 'start'))
+    s.append(T(560, 240, '物之有用　在其已定', 9.5, FADE, 'start'))
+    s.append(T(380, 372, '灰者，非燼之謂，乃可執之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022}
 
 
 def build(n):
