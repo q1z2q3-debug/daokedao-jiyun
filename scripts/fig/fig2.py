@@ -949,7 +949,35 @@ def f033():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033}
+def f034():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　刪第二十七　師姦切·與山通', 13, FADE))
+    # 竹简
+    for i in range(7):
+        x = 208 + i * 16
+        s.append('<path d="M%d,140 L%d,320" stroke="%s" stroke-width="1.2" fill="none"/>' % (x, x, INK))
+    s.append('<path d="M202,164 L310,164 M202,296 L310,296" stroke="%s" stroke-width="0.8" fill="none"/>' % FADE)
+    # 削去右侧三简（虚线）
+    for i in (5, 6):
+        x = 208 + i * 16
+        s.append('<path d="M%d,140 L%d,320" stroke="%s" stroke-width="0.9" stroke-dasharray="4 5" fill="none"/>' % (x, x, FADE))
+    # 刀
+    s.append('<path d="M352,150 L392,124" stroke="%s" stroke-width="1.8" fill="none"/>' % ZHE)
+    s.append('<path d="M352,150 L338,166" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append(T(384, 200, '剟而去之', 8.8, ZHE))
+    s.append(T(96, 96, '說文：刪，剟也', 12, INK, 'start'))
+    s.append(T(96, 122, '師姦切　文八', 9.5, FADE, 'start'))
+    s.append(T(96, 200, '削者去其多余', 9.2, INK, 'start'))
+    s.append(T(96, 224, '定者存其当存', 9.2, INK, 'start'))
+    s.append(T(96, 262, '刪詩三百　去多存少', 9.0, FADE, 'start'))
+    s.append(T(96, 286, '而詩之道反明', 9.0, FADE, 'start'))
+    s.append(T(380, 386, '刪者，非削之謂，乃定之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034}
 
 
 def build(n):
