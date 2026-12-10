@@ -308,7 +308,39 @@ def f010():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010}
+def f011():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　江第四　古雙切·獨用', 13, FADE))
+    # 三宽韵在左
+    for i, (ch, n) in enumerate([('東', '六百八十九'), ('冬', '一百三'), ('鍾', '三百八十')]):
+        y = 96 + i * 76
+        s.append(C(150, y, 30, INK, 1.1))
+        s.append(T(150, y + 6, ch, 15, INK))
+        s.append(T(200, y + 4, n + '字', 9, FADE, 'start'))
+    s.append(T(150, 330, '相連而通其二', 9, FADE))
+    # 墙
+    for i in range(9):
+        s.append(L(330, 86 + i * 30, 330, 100 + i * 30, 2, ZHE))
+    s.append(T(330, 76, '獨用之界', 9, ZHE))
+    # 江在右
+    s.append(C(430, 200, 34, ZHE, 1.6))
+    s.append(T(430, 208, '江', 18, ZHE))
+    s.append(T(430, 258, '一百七十五字　十八户', 9, FADE))
+    s.append(T(430, 300, '不與鄰通', 9, ZHE))
+    s.append(T(560, 100, '界有二因', 11, INK, 'start'))
+    s.append(T(560, 126, '一由音之孤：江自成一格，', 9, FADE, 'start'))
+    s.append(T(560, 146, '不與東冬鍾合；', 9, FADE, 'start'))
+    s.append(T(560, 172, '二由功令之定：押韵不許通，', 9, FADE, 'start'))
+    s.append(T(560, 192, '遂以獨用標之。', 9, FADE, 'start'))
+    s.append(T(560, 226, '戶同而字增者，增在異體；', 9, INK, 'start'))
+    s.append(T(560, 246, '界不移而字可長。', 9, INK, 'start'))
+    s.append(T(380, 372, '江者，非水名之謂，乃眾流之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011}
 
 
 def build(n):
