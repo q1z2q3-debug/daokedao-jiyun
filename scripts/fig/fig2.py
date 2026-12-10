@@ -530,7 +530,37 @@ def f017():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017}
+def f018():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　模第十一　蒙晡切·與虞通', 13, FADE))
+    # 左半范
+    s.append('<path d="M96,150 L196,150 L196,290 L96,290 Z" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append('<path d="M196,150 L196,290" stroke="%s" stroke-width="0" fill="none"/>' % INK)
+    s.append('<path d="M196,166 C170,176 166,262 196,274" stroke="%s" stroke-width="1.2" fill="none"/>' % FADE)
+    # 右半范
+    s.append('<path d="M330,150 L430,150 L430,290 L330,290 Z" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append('<path d="M330,166 C356,176 360,262 330,274" stroke="%s" stroke-width="1.2" fill="none"/>' % FADE)
+    s.append(T(146, 322, '范', 11, FADE))
+    s.append(T(380, 322, '范', 11, FADE))
+    # 合
+    s.append(L(212, 220, 314, 220, 0.9, LINE))
+    s.append(C(263, 220, 2.2, FADE, 1, FADE))
+    s.append(T(263, 206, '合', 10, ZHE))
+    s.append(T(263, 240, '兩范相合', 8, FADE))
+    s.append(T(263, 336, '器從型出', 8.5, FADE))
+    # 说
+    s.append(T(96, 96, '說文：模，法也', 12, INK, 'start'))
+    s.append(T(96, 122, '从木，或从大，亦作橅', 9.5, FADE, 'start'))
+    s.append(T(470, 160, '型立而後器從', 10, INK, 'start'))
+    s.append(T(470, 186, '器成而後法名', 10, INK, 'start'))
+    s.append(T(470, 226, '文之有法，猶器之有模', 9.5, FADE, 'start'))
+    s.append(T(380, 372, '模者，非法之謂，乃型之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018}
 
 
 def build(n):
