@@ -278,7 +278,37 @@ def f009():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009}
+def f010():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　鍾第三　諸容切', 13, FADE))
+    # 一音三义
+    s.append(C(196, 214, 52, INK, 1.6))
+    s.append(T(196, 224, '鍾', 26, INK))
+    s.append(T(196, 292, '諸容切　一户三十三字', 9, FADE))
+    import math
+    items = [('酒器', 78, 108), ('量名', 330, 132), ('姓', 330, 300)]
+    for (w, x, y) in items:
+        s.append(C(x, y, 34, ZHE, 1.2))
+        s.append(T(x, y + 5, w, 10, ZHE))
+        dx, dy = x - 196, y - 214
+        d = math.hypot(dx, dy)
+        s.append(L(round(196 + dx / d * 56, 1), round(214 + dy / d * 56, 1),
+                   round(x - dx / d * 38, 1), round(y - dy / d * 38, 1), 0.8, LINE))
+    s.append(T(196, 150, '說文所訓', 8, FADE))
+    s.append(T(470, 96, '說文：鍾，酒器也', 12, INK, 'start'))
+    s.append(T(470, 122, '一曰聚也　一曰當也　又姓', 10, FADE, 'start'))
+    s.append(T(470, 168, '音一而義三，集韻並著之，', 10, INK, 'start'))
+    s.append(T(470, 190, '不以一義廢其二。', 10, INK, 'start'))
+    s.append(T(470, 232, '戶以音別，字以形別；', 10, FADE, 'start'))
+    s.append(T(470, 254, '一戶三十三字，同音而異形。', 10, FADE, 'start'))
+    s.append(T(470, 296, '聚者，音之聚；散者，義之散', 9, FADE, 'start'))
+    s.append(T(380, 372, '鍾者，非酒器之謂，乃聚之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010}
 
 
 def build(n):
