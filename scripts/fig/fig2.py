@@ -733,7 +733,35 @@ def f024():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024}
+def f025():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　諄第十八　朱倫切', 13, FADE))
+    # 口
+    s.append('<path d="M244,214 C258,204 288,204 302,214 C288,224 258,224 244,214 Z" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    # 声入
+    for k in range(3):
+        y0 = 200 + k * 14
+        s.append('<path d="M318,%d Q342,%d 366,%d" stroke="%s" stroke-width="1.0" fill="none"/>'
+                 % (y0, y0 - 6, y0 + 2, FADE))
+    # 耳
+    s.append('<path d="M400,190 C440,196 440,250 404,254 C420,242 420,204 400,190 Z" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append('<path d="M404,210 C414,214 414,228 406,232" stroke="%s" stroke-width="1.0" fill="none"/>' % FADE)
+    s.append(T(262, 250, '告', 9, FADE))
+    s.append(T(418, 276, '曉', 9, FADE))
+    s.append(T(340, 300, '告而入　入而熟　是謂諄', 9, FADE))
+    # 说
+    s.append(T(96, 96, '說文：諄，告曉之孰也', 11.5, INK, 'start'))
+    s.append(T(96, 122, '一曰懇誠皃　通作訰', 9.5, FADE, 'start'))
+    s.append(T(470, 140, '告在事', 9.5, INK, 'start'))
+    s.append(T(470, 164, '恳在情', 9.5, INK, 'start'))
+    s.append(T(470, 204, '告而至于熟　然后为谆', 9.5, FADE, 'start'))
+    s.append(T(380, 372, '諄者，非懇之謂，乃告曉之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025}
 
 
 def build(n):
