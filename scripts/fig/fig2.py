@@ -1127,7 +1127,32 @@ def f040():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040}
+def f041():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　豪第六　乎刀切·與肴通', 13, FADE))
+    # 豕背
+    s.append('<path d="M200,282 C210,238 260,222 320,232 C364,240 386,266 388,290" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append('<path d="M200,282 L386,290" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    s.append('<path d="M388,290 L396,308 M388,290 L394,310" stroke="%s" stroke-width="1" fill="none"/>' % INK)
+    s.append('<circle cx="200" cy="272" r="4" stroke="%s" stroke-width="1" fill="none"/>' % INK)
+    # 鬣
+    for i in range(9):
+        x = 230 + i * 16
+        h = 44 if i != 5 else 62
+        s.append('<path d="M%d,238 L%d,%d" stroke="%s" stroke-width="1.2" fill="none"/>' % (x, x - 2, 238 - h, ZHE if i == 5 else INK))
+    s.append(T(310, 148, '一毛粗如筆管', 8.6, ZHE))
+    s.append(T(96, 96, '說文：豪，豕鬛如筆管者', 11.6, INK, 'start'))
+    s.append(T(96, 122, '籕从豕　或省', 9.5, FADE, 'start'))
+    s.append(T(430, 200, '毛之硬者曰豪', 9.2, INK, 'start'))
+    s.append(T(430, 224, '人之强者曰豪杰', 9.2, INK, 'start'))
+    s.append(T(430, 256, '豪之名，自毛始', 9.0, FADE, 'start'))
+    s.append(T(380, 380, '豪者，非大之謂，乃毛之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041}
 
 
 def build(n):
