@@ -900,7 +900,32 @@ def f031():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031}
+def f032():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　寒第二十五　河干切·與桓通', 13, FADE))
+    # 宀 屋顶
+    s.append('<path d="M186,190 L263,132 L340,190" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append('<path d="M200,196 L263,148 L326,196" stroke="%s" stroke-width="0.8" fill="none"/>' % FADE)
+    # 人 蜷坐
+    s.append('<circle cx="263" cy="208" r="7.5" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    s.append('<path d="M263,216 C254,224 252,236 259,244 M263,216 C272,224 274,236 267,244" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    # 艸薦 覆
+    s.append('<path d="M206,252 C238,242 288,242 320,252" stroke="%s" stroke-width="1.5" fill="none"/>' % ZHE)
+    for x0 in (222, 244, 266, 288, 304):
+        s.append('<path d="M%d,250 L%d,262" stroke="%s" stroke-width="0.8" fill="none"/>' % (x0, x0 - 6, ZHE))
+    s.append(T(263, 286, '艸薦覆之', 8.8, ZHE))
+    s.append(T(96, 96, '說文：寒，凍也', 12, INK, 'start'))
+    s.append(T(96, 122, '从人在宀下，从艸薦之', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '人在屋下', 9.5, INK, 'start'))
+    s.append(T(430, 184, '草荐覆之', 9.5, INK, 'start'))
+    s.append(T(430, 224, '寒字是一幅过冬图', 9.2, FADE, 'start'))
+    s.append(T(380, 372, '寒者，非冷之謂，乃人之避冷之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032}
 
 
 def build(n):
