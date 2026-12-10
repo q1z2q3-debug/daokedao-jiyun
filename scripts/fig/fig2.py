@@ -1204,7 +1204,38 @@ def f043():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043}
+def f044():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　麻第九　謨加切·與歌戈通', 13, FADE))
+    # 屋
+    s.append('<path d="M160,196 L246,142 L332,196" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append('<path d="M172,196 L172,300 M320,196 L320,300" stroke="%s" stroke-width="1" fill="none"/>' % INK)
+    s.append('<path d="M160,300 L332,300" stroke="%s" stroke-width="0.9" fill="none"/>' % INK)
+    # 麻束
+    for i in range(5):
+        x = 190 + i * 10
+        s.append('<path d="M%d,242 L%d,296" stroke="%s" stroke-width="1.1" fill="none"/>' % (x, x - 2, INK))
+    s.append('<path d="M186,254 L232,254" stroke="%s" stroke-width="0.9" fill="none"/>' % ZHE)
+    s.append('<path d="M188,240 L192,228 M200,240 L204,226 M212,240 L216,228" stroke="%s" stroke-width="0.8" fill="none"/>' % FADE)
+    # 沤麻池
+    s.append('<path d="M262,270 L306,270" stroke="%s" stroke-width="1" fill="none"/>' % FADE)
+    s.append('<path d="M266,278 L302,278" stroke="%s" stroke-width="1" fill="none"/>' % FADE)
+    for x in (272, 288):
+        s.append('<path d="M%d,262 L%d,274" stroke="%s" stroke-width="1" fill="none"/>' % (x, x, INK))
+    s.append(T(284, 292, '漚麻', 7.8, FADE))
+    s.append(T(210, 322, '一束麻　在檐下', 8.4, ZHE))
+    s.append(T(96, 96, '說文：麻，與林同', 12, INK, 'start'))
+    s.append(T(96, 122, '人所治，在屋下　亦姓', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '草生于野', 9.5, INK, 'start'))
+    s.append(T(430, 184, '麻成于屋', 9.5, INK, 'start'))
+    s.append(T(430, 224, '治之而后可用', 9.0, FADE, 'start'))
+    s.append(T(380, 380, '麻者，非草之謂，乃治之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044}
 
 
 def build(n):
