@@ -977,7 +977,31 @@ def f034():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034}
+def f035():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　山第二十八　師間切·與刪通', 13, FADE))
+    # 山
+    s.append('<path d="M150,330 L236,222 L262,254 L300,196 L364,330" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    # 气
+    for i, x in enumerate((252, 276, 300, 324, 348)):
+        s.append('<path d="M%d,196 C%d,168 %d,148 %d,126" stroke="%s" stroke-width="1.2" fill="none"/>' % (x, x - 6, x + 6, x, ZHE if i == 2 else FADE))
+    # 芽
+    for x, y in ((252, 126), (300, 118), (348, 126)):
+        s.append('<path d="M%d,126 L%d,112" stroke="%s" stroke-width="1" fill="none"/>' % (x, x, FADE))
+        s.append('<circle cx="%d" cy="108" r="2.6" stroke="%s" stroke-width="0.9" fill="none"/>' % (x, FADE))
+    s.append(T(300, 250, '宣', 13, ZHE))
+    s.append(T(96, 96, '說文：山，宣也', 12, INK, 'start'))
+    s.append(T(96, 122, '宣氣散生萬物　又姓', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '高者其形', 9.5, INK, 'start'))
+    s.append(T(430, 184, '宣者其功', 9.5, INK, 'start'))
+    s.append(T(430, 224, '氣自山出　物由之生', 9.2, FADE, 'start'))
+    s.append(T(380, 384, '山者，非高之謂，乃宣之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035}
 
 
 def build(n):
