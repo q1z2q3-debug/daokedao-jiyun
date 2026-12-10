@@ -925,7 +925,31 @@ def f032():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032}
+def f033():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲二　桓第二十六　胡官切·與寒通', 13, FADE))
+    # 路
+    s.append('<path d="M300,208 L238,350" stroke="%s" stroke-width="1.1" fill="none"/>' % FADE)
+    s.append('<path d="M300,208 L362,350" stroke="%s" stroke-width="1.1" fill="none"/>' % FADE)
+    # 木表
+    s.append('<path d="M300,196 L300,96" stroke="%s" stroke-width="2" fill="none"/>' % INK)
+    s.append('<path d="M270,104 L330,104" stroke="%s" stroke-width="1.6" fill="none"/>' % INK)
+    s.append('<path d="M300,96 L286,84 M300,96 L314,84" stroke="%s" stroke-width="0.8" fill="none"/>' % INK)
+    s.append(T(248, 132, '此', 10, INK))
+    s.append(T(352, 132, '彼', 10, INK))
+    # 说
+    s.append(T(96, 96, '說文：桓，亭郵表也', 12, INK, 'start'))
+    s.append(T(96, 122, '一說漢法亭部', 9.5, FADE, 'start'))
+    s.append(T(430, 160, '一木立处', 9.5, INK, 'start'))
+    s.append(T(430, 184, '两境自分', 9.5, INK, 'start'))
+    s.append(T(430, 224, '桓之为桓，在分不在立', 9.2, FADE, 'start'))
+    s.append(T(380, 396, '桓者，非柱之謂，乃表之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033}
 
 
 def build(n):
