@@ -340,7 +340,34 @@ def f011():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011}
+def f012():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　支第五　章移切', 13, FADE))
+    # 竹竿断为两半
+    for (x0, x1) in ((96, 226), (300, 430)):
+        s.append(R(x0, 158, x1 - x0, 20, INK, 1.2))
+        for x in (x0 + 34, x0 + 78, x0 + 122):
+            if x < x1 - 6:
+                s.append(L(x, 158, x, 178, 1, FADE))
+    s.append(T(263, 168, '分', 15, ZHE))
+    s.append(T(263, 194, '手持半竹', 8, FADE))
+    s.append(T(96, 136, '去竹之枝', 9, FADE))
+    s.append(T(96, 208, '一竿斷為二　枝去而干在', 9, INK))
+    s.append(T(96, 246, '六十七户分之，支韵一干未折', 9, FADE))
+    # 右说
+    s.append(T(480, 100, '說文：支，去竹之枝也', 11, INK, 'start'))
+    s.append(T(480, 124, '从手持半竹　一曰分也', 10, FADE, 'start'))
+    s.append(T(480, 168, '韵以支名，义归于分；', 10, INK, 'start'))
+    s.append(T(480, 190, '名与义合，非偶然也。', 10, INK, 'start'))
+    s.append(T(480, 232, '分者，户之分；合者，韵之合。', 10, FADE, 'start'))
+    s.append(T(480, 254, '支与脂之通，三韵一束而境拓。', 9, FADE, 'start'))
+    s.append(T(380, 372, '支者，非竹枝之謂，乃分之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012}
 
 
 def build(n):
