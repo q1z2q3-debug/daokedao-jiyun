@@ -461,7 +461,39 @@ def f015():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015}
+def f016():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　魚第九　牛居切·獨用', 13, FADE))
+    # 鱼身
+    s.append('<path d="M150,200 L210,168 L272,178 L312,200 L272,222 L210,232 Z" stroke="%s" stroke-width="1.6" fill="none"/>' % INK)
+    # 燕尾
+    s.append(L(150, 200, 108, 172, 1.6, INK))
+    s.append(L(150, 200, 108, 228, 1.6, INK))
+    s.append(L(150, 200, 148, 200, 1.2, FADE))
+    s.append(T(96, 152, '燕尾', 9, ZHE, 'start'))
+    # 目
+    s.append(C(282, 192, 3, INK, 1, INK))
+    # 鳞
+    for i in range(4):
+        x = 176 + i * 26
+        s.append(L(x, 184, x + 10, 200, 0.7, LINE))
+        s.append(L(x + 10, 200, x, 216, 0.7, LINE))
+    s.append(T(220, 268, '象形　肖其形则通其名', 9, FADE))
+    # 右说
+    s.append(T(470, 96, '說文：魚，水蟲也，象形', 12, INK, 'start'))
+    s.append(T(470, 120, '魚尾與燕尾相似', 10, FADE, 'start'))
+    s.append(T(470, 162, '此訓不言魚之性，只言魚之形；', 9.5, INK, 'start'))
+    s.append(T(470, 184, '象形之字，说解当如此。', 9.5, INK, 'start'))
+    s.append(T(470, 226, '许慎以燕尾说鱼尾，', 10, FADE, 'start'))
+    s.append(T(470, 248, '是教人看字，不是教人识鱼。', 10, FADE, 'start'))
+    s.append(T(470, 290, '四百五十八字，多日用之名', 9, FADE, 'start'))
+    s.append(T(380, 372, '魚者，非水蟲之謂，乃象之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016}
 
 
 def build(n):
