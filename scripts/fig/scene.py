@@ -274,7 +274,30 @@ def sc_008(d):
     seal(d, 688, 322)
 
 
-SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007, 8: sc_008}
+def sc_009(d):
+    txt(d, 300, 24, '集韻卷一　平聲一　冬第二（都宗切·與鍾通）　十二户　一百三字', 10, FADE)
+    box(d, 96, 62, 400, 268, w=1.4)
+    heads = ['冬', '炵', '彤', '䃧', '農', '鬆', '宗', '賨', '䃔', '攻', '㳘', '䃔']
+    for i, ch in enumerate(heads):
+        c, r = i % 6, i // 6
+        cx, cy = 130 + c * 45, 108 + r * 70
+        circ(d, cx, cy, 16, 1.2, ZHE if i == 11 else INK)
+        txt(d, cx, cy + 1, ch, 9, ZHE if i == 11 else INK)
+    line(d, 110, 240, 386, 240, w=0.8, col=FADE)
+    txt(d, 248, 256, '十二圓　末户䃔同字異切　赭者别之', 7.5, FADE)
+    txt(d, 500, 100, '户　十二', 11, ZHE, anchor='lm')
+    txt(d, 500, 126, '字　一百三', 10, INK, anchor='lm')
+    txt(d, 500, 152, '最户　彤三十三字', 10, INK, anchor='lm')
+    txt(d, 500, 178, '孤户　㳘·䃔 各一字', 9, INK, anchor='lm')
+    txt(d, 500, 212, '東六百八十九字而獨用', 9, FADE, anchor='lm')
+    txt(d, 500, 232, '冬一百三字而與鍾通', 9, FADE, anchor='lm')
+    txt(d, 300, 312, '窄者不足供押，故許其與鄰韵相通', 9, FADE)
+    txt(d, 300, 348, '冬者，非寒之謂，乃終之謂也', 12, INK)
+    caption(d, 690, 46, '集韻卷一　冬第二')
+    seal(d, 688, 322)
+
+
+SCENES = {1: sc_001, 2: sc_002, 3: sc_003, 4: sc_004, 5: sc_005, 6: sc_006, 7: sc_007, 8: sc_008, 9: sc_009}
 
 
 def build(n):

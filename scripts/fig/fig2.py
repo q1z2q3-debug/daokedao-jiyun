@@ -244,7 +244,41 @@ def f008():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008}
+def f009():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻　平聲一　冬第二　都宗切·與鍾通', 13, FADE))
+    # 四时一线
+    s.append(L(96, 112, 412, 112, 1.6, INK))
+    for i, ch in enumerate(['春', '夏', '秋', '冬']):
+        x = 96 + i * 105
+        s.append(L(x, 104, x, 120, 1.2, INK if i < 3 else ZHE))
+        s.append(T(x, 92, ch, 12, FADE if i < 3 else ZHE))
+    s.append(T(96, 138, '四時', 8, FADE))
+    s.append(T(412, 138, '冬居其末', 9, ZHE))
+    # 終 → 藏
+    s.append(C(186, 220, 40, INK, 1.4))
+    s.append(T(186, 228, '終', 20, INK))
+    s.append(C(330, 220, 40, ZHE, 1.4))
+    s.append(T(330, 228, '藏', 20, ZHE))
+    s.append(L(228, 220, 288, 220, 1, FADE))
+    s.append(T(258, 208, '非盡', 9, FADE))
+    s.append(T(258, 244, '故曰藏', 9, FADE))
+    s.append(T(258, 300, '萬物不收於外而收於內', 10, INK))
+    # 右说
+    s.append(T(470, 96, '說文：冬，四時盡也', 12, INK, 'start'))
+    s.append(T(470, 120, '釋名：冬，終也', 11, FADE, 'start'))
+    s.append(T(470, 160, '終者，一年之事至此而訖；', 10, INK, 'start'))
+    s.append(T(470, 182, '藏者，一歲之生至此而伏。', 10, INK, 'start'))
+    s.append(T(470, 224, '訖於外者，藏於內，', 10, FADE, 'start'))
+    s.append(T(470, 246, '故冬非死，乃待春。', 10, FADE, 'start'))
+    s.append(T(470, 288, '與鍾通者，窄韵借鄰，非法外之寬', 9, FADE, 'start'))
+    s.append(T(380, 372, '冬者，非寒之謂，乃終之謂也', 13, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009}
 
 
 def build(n):
