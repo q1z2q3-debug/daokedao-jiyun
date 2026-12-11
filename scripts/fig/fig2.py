@@ -1468,7 +1468,36 @@ def f053():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053}
+def f054():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷四　平聲四　矦第十九　胡侯切·與尤幽通', 13, FADE))
+    # 两柱
+    s.append('<path d="M250,110 L250,330 M410,110 L410,330" stroke="%s" stroke-width="1.3" fill="none"/>' % INK)
+    # 张布
+    s.append('<path d="M250,116 L410,116 L410,300 L250,300 Z" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    # 布上熊 简笔
+    s.append('<circle cx="330" cy="182" r="13" stroke="%s" stroke-width="1" fill="none"/>' % ZHE)
+    s.append('<path d="M312,172 L306,164 M348,172 L354,164" stroke="%s" stroke-width="1" fill="none"/>' % ZHE)
+    s.append('<path d="M330,195 L330,226 M330,226 L316,250 M330,226 L344,250" stroke="%s" stroke-width="1" fill="none"/>' % ZHE)
+    # 矢
+    s.append('<path d="M462,300 L352,192" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M352,192 L364,193 M352,192 L356,204" stroke="%s" stroke-width="1.0" fill="none"/>' % INK)
+    s.append('<path d="M446,285 L438,270 M454,292 L446,277 M462,300 L454,285" stroke="%s" stroke-width="0.8" fill="none"/>' % INK)
+    s.append(T(268, 340, '張布　矢在其下', 8.2, ZHE))
+    s.append(T(96, 96, '說文：春饗所䠶矦也', 11.5, INK, 'start'))
+    s.append(T(96, 120, '从人从厂，象張布', 9.0, FADE, 'start'))
+    s.append(T(96, 142, '矢在其下', 9.0, FADE, 'start'))
+    s.append(T(96, 196, '天子射熊虎豹', 8.6, INK, 'start'))
+    s.append(T(96, 216, '諸侯射熊豕虎', 8.6, INK, 'start'))
+    s.append(T(96, 236, '大夫射麋　士射鹿豕', 8.4, INK, 'start'))
+    s.append(T(96, 262, '所射之布　即所守之份', 8.2, ZHE, 'start'))
+    s.append(T(380, 380, '侯者，非爵之謂，乃射之的之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054}
 
 
 def build(n):
