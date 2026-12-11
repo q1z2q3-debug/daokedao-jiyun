@@ -1264,7 +1264,36 @@ def f045():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045}
+def f046():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷三　平聲三　唐第十一　徒郎切·與陽通', 13, FADE))
+    # 人
+    s.append('<circle cx="270" cy="212" r="10" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M270,222 L270,268" stroke="%s" stroke-width="1.3" fill="none"/>' % INK)
+    s.append('<path d="M270,268 L260,302 M270,268 L282,300" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    s.append('<path d="M270,238 L250,252 M270,240 L288,228" stroke="%s" stroke-width="1.1" fill="none"/>' % INK)
+    # 大言（涡）
+    for i, (x2, y0, y1) in enumerate(((316, 196, 250), (340, 188, 258), (364, 180, 266))):
+        s.append('<path d="M286,222 C310,%d %d,%d %d,%d" stroke="%s" stroke-width="1" fill="none"/>' % (y0 - 4, x2 - 8, y0, x2, (y0 + y1) / 2, ZHE if i == 1 else FADE))
+        s.append('<path d="M286,224 C310,%d %d,%d %d,%d" stroke="%s" stroke-width="1" fill="none"/>' % (y1 + 4, x2 - 8, y1, x2, (y0 + y1) / 2, ZHE if i == 1 else FADE))
+    s.append(T(352, 176, '大言', 9, ZHE))
+    # 简
+    s.append('<path d="M420,206 L438,198 L438,286 L420,294 Z" stroke="%s" stroke-width="1" fill="none"/>' % INK)
+    for y in (216, 232, 248, 264):
+        s.append('<path d="M423,%d L435,%d" stroke="%s" stroke-width="0.7" fill="none"/>' % (y, y - 4, FADE))
+    s.append(T(96, 96, '說文：唐，大言也', 12, INK, 'start'))
+    s.append(T(96, 122, '又國名　亦姓', 9.5, FADE, 'start'))
+    s.append(T(96, 200, '国名朝代之名', 9.2, INK, 'start'))
+    s.append(T(96, 222, '皆后起之借', 9.2, INK, 'start'))
+    s.append(T(96, 250, '其字之本', 9.0, FADE, 'start'))
+    s.append(T(96, 270, '只一句大话', 9.0, FADE, 'start'))
+    s.append(T(380, 380, '唐者，非國之謂，乃大言之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046}
 
 
 def build(n):
