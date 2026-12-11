@@ -3190,11 +3190,135 @@ def f114():
     return ''.join(s)
 
 
+
+def f115():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷六　上聲下　忝第五十一　他點切·獨用', 13, FADE))
+    # 心（下）
+    s.append('<path d="M380,258 C346,236 340,208 358,196 C370,186 380,198 380,206 C380,198 390,186 402,196 C420,208 414,236 380,258 Z" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    # 手自上按（天）
+    s.append(L(380, 168, 380, 132, 1.2, FADE))
+    s.append('<path d="M344,168 Q380,178 416,168" stroke="%s" stroke-width="2.0" fill="none"/>' % ZHE)
+    for i, x in enumerate((358, 374, 390, 404)):
+        s.append(L(x, 178, x, 190, 1.0, ZHE))
+    s.append(T(380, 292, '忝：辱也，从心天聲', 8.0, FADE))
+    s.append(T(96, 96, '忝：辱也（二字）', 11.2, INK, 'start'))
+    s.append(T(96, 120, '非愧之謂，乃見加於身', 8.0, ZHE, 'start'))
+    s.append(T(96, 144, '十二户五十九字', 8.0, INK, 'start'))
+    s.append(T(96, 168, '忝　十三', 7.6, INK, 'start'))
+    s.append(T(96, 190, '點：小黑也（八）', 7.6, FADE, 'start'))
+    s.append(T(96, 212, '玷：玉瑕　䍄：器缺（同在首户）', 7.0, FADE, 'start'))
+    s.append(T(380, 380, '忝者，非愧之謂，乃辱之謂也', 11.4, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f116():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷六　上聲下　儼第五十二　魚檢切·獨用', 13, FADE))
+    # 仰首侧脸（面朝右）
+    s.append('<path d="M368,132 L396,124 L406,150 L418,168 L414,182 L420,190 L408,196 L404,214 L384,222 L370,208" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append(C(393, 148, 3.2, INK, 0.8))
+    s.append(C(379, 182, 6.0, INK, 0.9))
+    # 冠
+    s.append('<path d="M362,130 Q382,110 406,118 L410,134" stroke="%s" stroke-width="1.6" fill="none"/>' % ZHE)
+    s.append('<path d="M362,130 L352,140" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    # 颈与肩
+    s.append(L(380, 222, 372, 240, 1.2))
+    s.append('<path d="M330,268 Q372,240 412,262" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append(T(380, 300, '儼：昂頭，一曰好皃，一曰恭也', 7.8, FADE))
+    s.append(T(96, 96, '儼：昂頭（二十一）', 11.2, INK, 'start'))
+    s.append(T(96, 120, '非莊之謂，乃首之仰', 8.0, ZHE, 'start'))
+    s.append(T(96, 144, '六户三十二字', 8.0, INK, 'start'))
+    s.append(T(96, 168, '儼二十一　餘五户共十一', 7.6, INK, 'start'))
+    s.append(T(96, 190, '貶：損也（六）', 7.6, FADE, 'start'))
+    s.append(T(96, 212, '隒：崖也　嶮：高峻皃', 7.2, FADE, 'start'))
+    s.append(T(380, 380, '儼者，非莊之謂，乃昂頭之謂也', 11.4, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f117():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷六　上聲下　豏第五十三　下斬切·獨用', 13, FADE))
+    # 豆荚（横长）
+    s.append('<path d="M302,172 Q302,140 344,134 L420,134 Q458,140 458,172 Q458,204 420,210 L344,210 Q302,204 302,172 Z" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append(L(302, 172, 458, 172, 0.6, '#D9CFBF'))
+    for i, x in enumerate((344, 380, 416)):
+        s.append(C(x, 172, 9, INK, 1.1))
+    s.append(C(344, 172, 4.2, ZHE, 1.0, fill=ZHE))
+    s.append(C(416, 172, 4.2, ZHE, 1.0, fill=ZHE))
+    s.append(T(380, 240, '豏：豆半生也（二熟一青）', 8.0, FADE))
+    s.append(T(96, 96, '豏：豆半生也', 11.2, INK, 'start'))
+    s.append(T(96, 120, '非鹹之謂，乃物之未成', 8.0, ZHE, 'start'))
+    s.append(T(96, 144, '十五户九十二字', 8.0, INK, 'start'))
+    s.append(T(96, 168, '槏：户也（十三）', 7.6, INK, 'start'))
+    s.append(T(96, 190, '減·黯·摻　各十一', 7.6, FADE, 'start'))
+    s.append(T(96, 212, '黯：深黑也　黭：黭黮', 7.2, FADE, 'start'))
+    s.append(T(380, 380, '豏者，非鹹之謂，乃豆半生之謂也', 11.4, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f118():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷六　上聲下　檻第五十四　戶黤切·獨用', 13, FADE))
+    # 笼框
+    s.append(L(310, 150, 450, 150, 1.4))
+    s.append(L(310, 246, 450, 246, 1.4))
+    for i in range(5):
+        x = 320 + i * 30
+        s.append(L(x, 150, x, 246, 1.1, FADE))
+    # 小兽
+    s.append('<path d="M360,240 Q356,214 372,208 L396,208 Q410,212 408,232 L400,240" stroke="%s" stroke-width="1.4" fill="none"/>' % INK)
+    s.append(C(402, 212, 5, INK, 1.0))
+    s.append(T(380, 274, '檻：籠也，一曰圈', 8.0, FADE))
+    s.append(T(96, 96, '檻：籠也（二十）', 11.2, INK, 'start'))
+    s.append(T(96, 120, '非欄之謂，乃圍而拘之', 8.0, ZHE, 'start'))
+    s.append(T(96, 144, '八户三十二字', 8.0, INK, 'start'))
+    s.append(T(96, 168, '檻二十　餘七户共十二', 7.6, INK, 'start'))
+    s.append(T(96, 190, '艦：四方施板以御矢，狀如牢', 6.9, FADE, 'start'))
+    s.append(T(96, 212, '闞：虎聲（三）　黤：青黑（二）', 7.0, FADE, 'start'))
+    s.append(T(380, 380, '檻者，非欄之謂，乃籠之謂也', 11.4, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+def f119():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷六　上聲下　范第五十五　父錽切·獨用', 13, FADE))
+    # 艸三叶
+    s.append('<path d="M354,214 Q360,180 334,142" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append('<path d="M380,214 Q380,172 380,128" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append('<path d="M406,214 Q400,180 426,142" stroke="%s" stroke-width="1.5" fill="none"/>' % INK)
+    s.append(L(346, 214, 414, 214, 1.2, INK))
+    # 竹简（法）
+    s.append(R(346, 226, 66, 18, ZHE, 1.3))
+    s.append(L(346, 235, 412, 235, 0.9, FADE))
+    s.append(T(380, 72, '范', 17, ZHE))
+    s.append(T(380, 268, '范：艸也，又姓；笵，法也，从竹', 8.0, FADE))
+    s.append(T(96, 96, '范：艸也，又姓（八）', 11.2, INK, 'start'))
+    s.append(T(96, 120, '非範之謂，乃艸之名', 8.0, ZHE, 'start'))
+    s.append(T(96, 144, '九户二十五字　上聲之末', 8.0, INK, 'start'))
+    s.append(T(96, 168, '范八　錽五', 7.6, INK, 'start'))
+    s.append(T(96, 190, '笵：竹簡書也，古法有竹刑', 6.9, FADE, 'start'))
+    s.append(T(96, 212, '凵·冂：張口', 7.2, FADE, 'start'))
+    s.append(T(380, 366, '范者，非範之謂，乃艸之謂也', 11.4, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
 FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054, 55: f055, 56: f056, 57: f057, 58: f058, 59: f059, 60: f060, 61: f061, 62: f062, 63: f063, 64: f064, 65: f065, 66: f066, 67: f067, 68: f068, 69: f069, 70: f070, 71: f071, 72: f072, 73: f073, 74: f074, 75: f075, 76: f076, 77: f077, 78: f078, 79: f079, 80: f080, 81: f081, 82: f082, 83: f083, 84: f084, 85: f085, 86: f086, 87: f087, 88: f088, 89: f089, 90: f090,
  91: f091, 92: f092, 93: f093, 94: f094, 95: f095, 96: f096,
  97: f097, 98: f098, 99: f099, 100: f100, 101: f101, 102: f102,
  103: f103, 104: f104, 105: f105, 106: f106, 107: f107, 108: f108,
- 109: f109, 110: f110, 111: f111, 112: f112, 113: f113, 114: f114}
+ 109: f109, 110: f110, 111: f111, 112: f112, 113: f113, 114: f114,
+ 115: f115, 116: f116, 117: f117, 118: f118, 119: f119}
 
 
 def build(n):
