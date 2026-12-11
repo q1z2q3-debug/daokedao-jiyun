@@ -1418,7 +1418,34 @@ def f051():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051}
+def f052():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷四　平聲四　登第十七　都騰切·與蒸通', 13, FADE))
+    # 车
+    s.append('<path d="M220,300 L400,300" stroke="%s" stroke-width="1.3" fill="none"/>' % INK)
+    s.append('<path d="M252,300 L252,254 M368,300 L368,254" stroke="%s" stroke-width="1" fill="none"/>' % INK)
+    s.append('<path d="M252,254 L368,254" stroke="%s" stroke-width="0.9" fill="none"/>' % INK)
+    s.append('<circle cx="258" cy="312" r="14" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<circle cx="362" cy="312" r="14" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    # 人 据车
+    s.append('<circle cx="418" cy="212" r="9" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M418,221 C412,240 408,262 404,276" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append('<path d="M404,276 L436,290 M404,276 L376,292" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M414,236 L400,254 M414,238 L392,248" stroke="%s" stroke-width="1" fill="none"/>' % ZHE)
+    s.append(T(276, 232, '两手据车　一足已上', 8.2, ZHE))
+    s.append(T(96, 96, '說文：登，上車也', 12, INK, 'start'))
+    s.append(T(96, 122, '从豆，象登車形', 9.5, FADE, 'start'))
+    s.append(T(96, 200, '升者自下而上', 9.2, INK, 'start'))
+    s.append(T(96, 222, '登者有所据而上', 9.0, INK, 'start'))
+    s.append(T(96, 252, '据车则登', 8.8, FADE, 'start'))
+    s.append(T(96, 272, '凭空则升', 8.8, FADE, 'start'))
+    s.append(T(380, 380, '登者，非升之謂，乃上車之謂也', 12.5, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052}
 
 
 def build(n):
