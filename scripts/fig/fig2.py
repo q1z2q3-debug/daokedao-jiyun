@@ -1656,7 +1656,37 @@ def f060():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054, 55: f055, 56: f056, 57: f057, 58: f058, 59: f059, 60: f060}
+def f061():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷四　平聲四　嚴第二十六　魚杴切·與鹽添咸銜凡通', 13, FADE))
+    # 符节自上下
+    s.append('<path d="M356,80 L404,80 L404,128 L356,128 Z" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    s.append('<path d="M380,88 L380,120" stroke="%s" stroke-width="1.0" fill="none"/>' % ZHE)
+    s.append('<path d="M380,130 L380,168" stroke="%s" stroke-width="0.6" stroke-dasharray="6 5" fill="none"/>' % FADE)
+    # 吏 承之疾走
+    s.append('<circle cx="380" cy="196" r="9" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M380,205 C374,226 372,248 376,272" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append('<path d="M376,272 L352,308 M376,272 L400,306" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M378,222 L406,196 M378,222 L348,200" stroke="%s" stroke-width="1" fill="none"/>' % ZHE)
+    # 疾走线
+    for i, y in enumerate([286, 300, 314]):
+        s.append('<path d="M430,%d L470,%d" stroke="%s" stroke-width="0.5" fill="none"/>' % (y, y, FADE))
+    s.append(T(380, 344, '一令既下　承者不敢缓', 8.2, ZHE))
+    s.append(T(96, 96, '說文：嚴，教命急也', 11.0, INK, 'start'))
+    s.append(T(96, 120, '教者上所施', 8.6, FADE, 'start'))
+    s.append(T(96, 140, '命者上所出', 8.6, FADE, 'start'))
+    s.append(T(96, 164, '急則嚴', 8.6, ZHE, 'start'))
+    s.append(T(96, 210, '同户：巖　嶔巖險也', 8.4, INK, 'start'))
+    s.append(T(96, 230, '凝　寒也', 8.4, INK, 'start'))
+    s.append(T(96, 250, '厂　隿射所蔽者也', 8.2, INK, 'start'))
+    s.append(T(96, 274, '嚴之象　為山為冰', 8.0, FADE, 'start'))
+    s.append(T(380, 380, '嚴者，非威之謂，乃教令之急之謂也', 11.8, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054, 55: f055, 56: f056, 57: f057, 58: f058, 59: f059, 60: f060, 61: f061}
 
 
 def build(n):
