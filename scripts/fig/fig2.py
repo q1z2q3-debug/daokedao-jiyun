@@ -1521,7 +1521,34 @@ def f055():
     return ''.join(s)
 
 
-FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054, 55: f055}
+def f056():
+    s = [svg_open()]
+    s.append(T(380, 26, '集韻卷四　平聲四　侵第二十一　千㝷切·與覃談鹽添咸銜嚴凡通', 13, FADE))
+    # 地面与扫痕
+    s.append('<path d="M160,300 L560,300" stroke="%s" stroke-width="1.2" fill="none"/>' % INK)
+    for i, x in enumerate(range(196, 545, 34)):
+        s.append('<path d="M%d,300 C%d,294 %d,294 %d,300" stroke="%s" stroke-width="0.6" fill="none"/>' % (x, x+8, x+20, x+26, FADE))
+    # 人持帚
+    s.append('<circle cx="200" cy="196" r="9" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M200,205 C196,228 196,252 200,274" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append('<path d="M200,274 L182,300 M200,274 L216,300" stroke="%s" stroke-width="1.1" fill="none"/>' % ZHE)
+    s.append('<path d="M204,226 L246,262" stroke="%s" stroke-width="1.2" fill="none"/>' % ZHE)
+    s.append('<path d="M244,258 L262,290" stroke="%s" stroke-width="1.0" fill="none"/>' % ZHE)
+    s.append('<path d="M248,262 L272,286 M252,266 L278,284 M256,270 L282,282" stroke="%s" stroke-width="0.7" fill="none"/>' % ZHE)
+    s.append(T(196, 344, '持帚而埽　一步一進', 8.2, ZHE))
+    s.append(T(96, 96, '說文：侵，漸進也', 11.5, INK, 'start'))
+    s.append(T(96, 120, '从人，又持帚', 9.0, FADE, 'start'))
+    s.append(T(96, 142, '若埽之進', 9.0, FADE, 'start'))
+    s.append(T(96, 196, '一曰五穀不升', 8.6, INK, 'start'))
+    s.append(T(96, 216, '謂之大侵', 8.6, INK, 'start'))
+    s.append(T(96, 240, '饑亦如帚之掃', 8.2, FADE, 'start'))
+    s.append(T(380, 380, '侵者，非犯之謂，乃漸進之謂也', 12.2, INK))
+    s.append(seal(688, 322))
+    s.append('</svg>')
+    return ''.join(s)
+
+
+FIGS = {1: f001, 2: f002, 3: f003, 4: f004, 5: f005, 6: f006, 7: f007, 8: f008, 9: f009, 10: f010, 11: f011, 12: f012, 13: f013, 14: f014, 15: f015, 16: f016, 17: f017, 18: f018, 19: f019, 20: f020, 21: f021, 22: f022, 23: f023, 24: f024, 25: f025, 26: f026, 27: f027, 28: f028, 29: f029, 30: f030, 31: f031, 32: f032, 33: f033, 34: f034, 35: f035, 36: f036, 37: f037, 38: f038, 39: f039, 40: f040, 41: f041, 42: f042, 43: f043, 44: f044, 45: f045, 46: f046, 47: f047, 48: f048, 49: f049, 50: f050, 51: f051, 52: f052, 53: f053, 54: f054, 55: f055, 56: f056}
 
 
 def build(n):
